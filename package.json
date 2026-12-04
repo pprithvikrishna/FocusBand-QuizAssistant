@@ -1,0 +1,9 @@
+{
+  "name": "focusband-quiz-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"tsx server/index.ts","build":"vite build && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outfile=dist/server.js","start":"node dist/server.js","check":"tsc --noEmit"},
+  "dependencies": {"@vitejs/plugin-react":"^4.7.0","cors":"^2.8.5","dotenv":"^16.4.7","express":"^4.21.2","lucide-react":"^0.468.0","openai":"^4.77.0","react":"^18.3.1","react-dom":"^18.3.1","vite":"^5.4.20","zod":"^3.24.2"},
+  "devDependencies": {"@types/cors":"^2.8.17","@types/express":"^5.0.0","@types/node":"^22.10.2","@types/react":"^18.3.18","@types/react-dom":"^18.3.5","esbuild":"^0.24.2","tsx":"^4.19.2","typescript":"^5.7.2"}
+}
